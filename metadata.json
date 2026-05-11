@@ -1,0 +1,6 @@
+{
+  "name": "Morphing Sketch 3D",
+  "description": "An interactive 3D vision where a hand-drawn sketch morphs into numbers 0-9 with dynamic rotation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
